@@ -1,159 +1,91 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <!-- SEO Meta Tags -->
-    <title>GreenStoreFinds | Plants, Pots & Gardening Supplies</title>
-
-    <meta name="description" content="Explore indoor plants, outdoor plants, plant pots, planters and useful gardening tools at GreenStoreFinds. Find gardening products for your home, balcony and garden.">
-
-    <meta name="robots" content="index, follow">
-
-    <link rel="canonical" href="https://greenstorefinds.github.io/">
-
-    <!-- Social Sharing -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="GreenStoreFinds | Grow Green. Shop Smart.">
-    <meta property="og:description" content="Explore indoor plants, outdoor plants, pots, planters and useful gardening supplies.">
-    <meta property="og:url" content="https://greenstorefinds.github.io/">
-    <meta property="og:image" content="https://greenstorefinds.github.io/images/logo.png">
-
-    <!-- Stylesheet -->
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse indoor plants, outdoor plants, pots and gardening supplies at GreenStoreFinds.">
+  <title>GreenStoreFinds | Grow Green. Shop Smart.</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="GreenStoreFinds logo">
+      <span>GreenStoreFinds</span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+      <a class="active" href="index.html">Home</a>
+      <a href="indoor-plants.html">Indoor Plants</a>
+      <a href="outdoor-plants.html">Outdoor Plants</a>
+      <a href="pots-planters.html">Pots &amp; Planters</a>
+      <a href="gardening-tools.html">Gardening Supplies</a>
+    </nav>
+  </header>
 
-    <!-- Header -->
-    <header class="site-header">
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A little more green, every day</p>
+        <h1>Find your next favourite <em>green thing.</em></h1>
+        <p>Explore plants and practical gardening finds for balconies, homes and gardens.</p>
+        <a class="button button-light" href="#categories">Explore categories</a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Illustration of a leafy potted plant">
+        <span class="hero-leaf">✿</span><span class="hero-pot"></span>
+      </div>
+    </section>
 
-        <a class="brand" href="index.html">
-            <img src="images/logo.png" alt="GreenStoreFinds logo">
-            <span>GreenStoreFinds</span>
+    <section class="section" id="categories">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Browse by interest</p>
+          <h2>Explore categories</h2>
+        </div>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="indoor-plants.html">
+          <div class="category-icon">🌿</div>
+          <h3>Indoor Plants</h3>
+          <p>Bring a fresh touch to your home.</p>
+          <span>Explore →</span>
         </a>
+        <a class="category-card" href="outdoor-plants.html">
+          <div class="category-icon">🌼</div>
+          <h3>Outdoor Plants</h3>
+          <p>Find plants for balconies and gardens.</p>
+          <span>Explore →</span>
+        </a>
+        <a class="category-card" href="pots-planters.html">
+          <div class="category-icon">🪴</div>
+          <h3>Pots &amp; Planters</h3>
+          <p>Give every plant a lovely home.</p>
+          <span>Explore →</span>
+        </a>
+        <a class="category-card" href="gardening-tools.html">
+          <div class="category-icon">🧤</div>
+          <h3>Gardening Tools &amp; Supplies</h3>
+          <p>Useful essentials for plant care.</p>
+          <span>Explore →</span>
+        </a>
+      </div>
+    </section>
+  </main>
 
-        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
-            ☰
-        </button>
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <strong>GreenStoreFinds</strong>
+      <p>Grow Green. Shop Smart.</p>
+    </div>
+    <div class="footer-links">
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="disclosure.html">Disclosure</a>
+    </div>
+    <p class="copyright">© <span data-year></span> GreenStoreFinds. All rights reserved.</p>
+  </footer>
 
-        <nav class="main-nav">
-            <a class="active" href="index.html">Home</a>
-            <a href="indoor-plants.html">Indoor Plants</a>
-            <a href="outdoor-plants.html">Outdoor Plants</a>
-            <a href="pots-planters.html">Pots &amp; Planters</a>
-            <a href="gardening-tools.html">Gardening Supplies</a>
-        </nav>
-
-    </header>
-
-
-    <!-- Main Content -->
-    <main>
-
-        <!-- Hero Section -->
-        <section class="hero">
-
-            <div class="hero-copy">
-
-                <p class="eyebrow">A little more green, every day</p>
-
-                <h1>Find your next favourite <em>green thing.</em></h1>
-
-                <p>
-                    Explore plants and practical gardening finds for balconies,
-                    homes and gardens.
-                </p>
-
-                <a class="button button-light" href="#categories">
-                    Explore categories
-                </a>
-
-            </div>
-
-            <div class="hero-art" role="img" aria-label="Illustration of a leafy potted plant">
-                <span class="hero-leaf">✿</span>
-                <span class="hero-pot"></span>
-            </div>
-
-        </section>
-
-
-        <!-- Categories Section -->
-        <section class="section" id="categories">
-
-            <div class="section-heading">
-
-                <div>
-                    <p class="eyebrow">Browse by interest</p>
-                    <h2>Explore categories</h2>
-                </div>
-
-            </div>
-
-            <div class="category-grid">
-
-                <a class="category-card" href="indoor-plants.html">
-                    <div class="category-icon">🌿</div>
-                    <h3>Indoor Plants</h3>
-                    <p>Bring a fresh touch to your home.</p>
-                    <span>Explore →</span>
-                </a>
-
-                <a class="category-card" href="outdoor-plants.html">
-                    <div class="category-icon">🌼</div>
-                    <h3>Outdoor Plants</h3>
-                    <p>Find plants for balconies and gardens.</p>
-                    <span>Explore →</span>
-                </a>
-
-                <a class="category-card" href="pots-planters.html">
-                    <div class="category-icon">🪴</div>
-                    <h3>Pots &amp; Planters</h3>
-                    <p>Give every plant a lovely home.</p>
-                    <span>Explore →</span>
-                </a>
-
-                <a class="category-card" href="gardening-tools.html">
-                    <div class="category-icon">🧤</div>
-                    <h3>Gardening Tools &amp; Supplies</h3>
-                    <p>Useful essentials for plant care.</p>
-                    <span>Explore →</span>
-                </a>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- Footer -->
-    <footer class="site-footer">
-
-        <div class="footer-brand">
-            <strong>GreenStoreFinds</strong>
-            <p>Grow Green. Shop Smart.</p>
-        </div>
-
-        <div class="footer-links">
-            <a href="about.html">About Us</a>
-            <a href="contact.html">Contact</a>
-            <a href="privacy-policy.html">Privacy Policy</a>
-            <a href="disclosure.html">Disclosure</a>
-        </div>
-
-        <p class="copyright">
-            © <span data-year></span> GreenStoreFinds. All rights reserved.
-        </p>
-
-    </footer>
-
-
-    <script src="js/script.js"></script>
-
+  <script src="js/script.js"></script>
 </body>
-
 </html>
